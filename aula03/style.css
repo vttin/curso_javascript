@@ -1,0 +1,142 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #444;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cabecalho-blog {
+    background: #0a0a0a;
+    padding: 20px 0;
+    border-bottom: 2px solid #222;
+}
+
+.cabecalho-blog nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho-blog h1 {
+    font-size: 2em;
+    color: #007bff;
+}
+
+.cabecalho-blog a {
+    text-decoration: none;
+}
+
+.cabecalho-blog ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.cabecalho-blog ul a {
+    color: #eee;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.conteudo-principal-blog {
+    padding: 40px 0;
+}
+
+.layout-blog {
+    display: flex;
+    gap: 30px;
+}
+
+.post {
+    flex: 3;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.data-post {
+    font-style: italic;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.post p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.post img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.barra-lateral {
+    flex: 1;
+    background: #f1f1f1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.barra-lateral h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #007bff;
+}
+
+.barra-lateral ul {
+    list-style-position: inside;
+}
+
+.barra-lateral li {
+    margin-bottom: 10px;
+}
+
+.barra-lateral a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.rodape-blog {
+    text-align: center;
+    padding: 20px 0;
+    background: #0a0a0a;
+    color: #fff;
+    font-size: 0.9em;
+}
+
+@media screen and (max-width: 400px) {
+    .layout-blog {
+        flex-direction: column;
+    }
+
+    .post,
+    .barra-lateral {
+        margin-bottom: 20px;
+    }
+
+    .cabecalho-blog nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

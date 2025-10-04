@@ -1,0 +1,110 @@
+/*Estilo geral para o corpo do site*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/*Cabeçalho*/
+/*Estilo gerais do cabeçalho*/
+
+.cabecalho-site {
+    display: flex;
+    /*Permite q os elementos em um container sejam organizados de forma flexivel, ajusta alinhamento e distribuição de espaço*/
+    justify-content: space-between;
+    /*ajusa os itens nas extremidades */
+    align-items: center;
+    /*alinha os itens no centro vertical*/
+    background-color: #333;
+    /*cor do fundo*/
+    color: #f0f0f0;
+    /*cor da fonte*/
+    padding: 20px;
+    /*espaço interno entre o conteudo do elemento*/
+}
+
+.cabecalho-site h1 {
+    margin: 0;
+}
+
+.cabecalho-site nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/*conteudo principal*/
+
+.conteudo-principal {
+    display: flex;
+    flex-wrap: wrap;
+    /*permite q a seções quebrem linha*/
+    justify-content: center;
+    gap: 20px;
+    /*espaço externos entre as seções*/
+    padding: 20px;
+}
+
+.botao{
+    background-color: #b81c1c;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+.botao:hover{
+    background-color: #851212;
+    transform: translateY(-1px);
+}
+
+.caixa-conteudo {
+    background-color: rgb(205, 205, 216);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 4px 6px 8px rgb(0, 0, 0);
+    flex: 1 1 300px;
+    /*1 -> seção cresce ate ocupar todo o espaço disponivel
+    1 -> seção diminui para ocupar espaço disponivel
+    300px -> determina o valor inicial, tamanho base da largura */
+    text-align: justify;
+}
+
+.rodape-site {
+    text-align: center;
+    padding: 20px 0;
+    background: #333;
+    color: #fff;
+    font-size: 0.9em;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+}
+
+
+.links:hover{
+    color: rgb(97, 189, 218);
+    transition: 0.5s;
+    text-decoration: underline;
+    
+}
+
+/*media querry funciona como um (se, entao) para a responsividade, de forma que: se o seite tiver a dimensão x,
+então algum ajuste sera aplicado no layout para garantir a consistencia e visibilidade das infomrações */
+
+@media screen and (max-width: 580px){
+    .cabecalho-site{
+        flex-direction: column; /*em telas menores o cabeçalho vai se empilhar*/
+        text-align: center;
+
+    }
+
+    .cabecalho-site nav{
+        margin-top: 10px;
+    }
+    
+}
