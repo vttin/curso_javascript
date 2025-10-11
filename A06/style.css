@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #adadad;
+}
+
+.container{
+    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+        height: 100vh; 
+        background-color: lightgray; 
+      
+}
+.container-filho{
+    width: 400px; 
+    height: 400px;
+    background-color: rgb(255, 255, 255); 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 4px 6px 5px rgb(121, 121, 121);
+   
+}
+
+.titulo1{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-weight: bold;
+}
+.titulo2{
+    font-weight: bold;
+}
+
+.input{
+    width: 400px;
+    height: 30px;
+    border-radius: 5px;
+    border-color: #adadad;
+    text-decoration: none;
+}
+.botao{
+    width: 408px;
+    height: 33px;
+    color: aliceblue;
+    background-color: rgba(39, 125, 238, 0.473);
+    border-radius: 4px;
+    transition: background-color 0.4s, box-shadow 0.3s;
+}
+
+.botao:enabled{
+    background-color: rgb(39, 125, 238)
+   
+}
+
+.mensagem-status{
+    margin-top: 5px;
+    font-size: xx-small;
+    height: 1.2em;
+}
+
+.erro{
+    color: red;
+    font-weight: bold;
+
+}
+
+.sucesso{
+    color: green;
+    font-weight: bold;
+    
+}

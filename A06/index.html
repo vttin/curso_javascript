@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro com confirmação de senha</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="container-filho">
+            <h1 class="titulo1">Cadastro Simples</h1>
+            <form id="cadastroForm">
+                <div class="input-group">
+                    <label for="email" class="titulo2">E-mail:</label><br />
+                    <input type="email" id="email" name="email" required oninput="validarFormulario()" class="input" />
+                    <p id="mensagemErroEmail" class="mensagem-status"></p>
+                    <label for="senha" class="titulo2">Senha:</label><br />
+                    <input type="password" id="senha" name="senha" required oninput="validarFormulario()" class="input" />
+                    <p id="mensagemErroSenha" class="mensagem-status"></p>
+                    <label for="confirmarSenha" class="titulo2">Confirmar Senha:</label><br />
+                    <input type="password" id="confirmarSenha" name="confirmarSenha" required oninput="validarFormulario()" class="input" />
+                    <p id="mensagemErroConfirmacao" class="mensagem-status"></p>
+                </div>
+                <button type="submit" id="btnEnviar" disabled class="botao">Enviar Cadastro</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
