@@ -32,7 +32,7 @@ function validarFormulario() {
         emailValido = true;
     }
 
-    // Validação da Senha
+    // Validação da Senha 6 caracteres
     if (senha.length < 6) {
         mensagemErroSenha.textContent = 'A senha deve ter pelo menos 6 caracteres.';
         mensagemErroSenha.className = 'mensagem-status';
@@ -42,9 +42,9 @@ function validarFormulario() {
         senhaValida = true;
     }
 
-    // Validação da confirmação de senha (precisa ser igual à senha E senha válida)
+    // Validação da confirmação de senha (precisa ser igual à senha e senha válida)
     if (!senhaValida) {
-        mensagemErroConfirmacao.textContent = ''; // Se senha inválida, não checa confirmação
+        mensagemErroConfirmacao.textContent = ''; // Se a senha for inválida, não checa confirmação
         confirmacaoValida = false;
     } else if (confirmarSenha !== senha) {
         mensagemErroConfirmacao.textContent = 'As senhas não coincidem.';
@@ -56,7 +56,7 @@ function validarFormulario() {
         confirmacaoValida = true;
     }
 
-    // Habilita botão só se todos os campos forem válidos
+    // Habilita botão só se todos os campos forem válidos 
     btnEnviar.disabled = !(emailValido && senhaValida && confirmacaoValida);
 }
 
